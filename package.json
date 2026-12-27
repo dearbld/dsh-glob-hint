@@ -1,0 +1,34 @@
+{
+  "name": "dsh-glob-hint",
+  "version": "0.1.0",
+  "description": "DSH plugin: when a multi-segment glob pattern returns \"No files found\" for a path outside the session working directory, append one hint sentence after the original result. Hint only: no re-run, no argument changes, non-empty results untouched.",
+  "main": "index.cjs",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-glob-hint.git"
+  },
+  "keywords": [
+    "dsh",
+    "plugin",
+    "glob",
+    "ripgrep",
+    "hint"
+  ],
+  "files": [
+    "index.cjs",
+    "README.md",
+    "LICENSE",
+    "tests/"
+  ],
+  "scripts": {
+    "test": "node tests/drill.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": "*"
+  }
+}
